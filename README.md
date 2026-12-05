@@ -1,18 +1,14 @@
 # 💫 About Me:
-👋 Hi, I’m **Farouk Bello - Backend & Mobile Engineer | Systems Architect & Blockchain Explorer**<br><br>I am a seasoned **Full-Stack and Mobile Developer** currently bridging the gap between high-performance Web2 systems and the decentralized future. With a deep mastery of **Flutter**, **Node.js**, and **NestJS**, I specialize in building seamless user experiences that don't compromise on backend integrity.<br><br>Currently, I am expanding my architecture across the high-speed ecosystems of **Solana** and **Toronet**, bringing "mobile-first" thinking to Web3 so decentralized applications feel as intuitive as the best fintech apps. Most of my day-to-day production work lives in private organizational repositories; this profile highlights selected public architecture and ongoing explorations.
+👋 Hi, I’m **Farouk Bello — Backend & Mobile Engineer | Systems Architect & Blockchain Explorer**<br><br>I am a seasoned **Full-Stack and Mobile Developer** bridging the gap between high-performance Web2 systems and the decentralized future. With a deep mastery of **Flutter**, **Node.js**, and **NestJS**, I specialize in building seamless user experiences that don't compromise on backend integrity.<br><br>Currently, I am expanding my architecture across two frontiers: building "mobile-first" Web3 infrastructure on **Solana** and **Toronet** so decentralized apps feel as intuitive as the best fintech products, and exploring **mobile game architecture, C# workflows, and Unity optimization** as I prepare for the **Google Play x Unity (GameUp Academy)** program. Most of my day-to-day production work lives in private organizational repositories; this profile highlights selected public architecture and ongoing experiments.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/faroukk-bello) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/maverick_3_0)
-
-## 🔭 Currently Exploring:
-- 🎮 **Mobile Game Architecture & Unity:** Applying my systems architecture, Java, Rust, and mobile engineering background to C# workflows, game loops, and Android optimization (gearing up for the **Google Play x Unity / GameUp Academy** track).
-- ⛓️ **Mobile-First Web3 Infrastructure:** Designing seamless non-custodial authentication, wallet UX, and SDKs across Solana and Toronet.
-
-## 🚀 Featured Public Project:
+## 🚀 Featured Public Projects:
 - 🔐 **[ToroPass](https://github.com/mav3rickx/toropass)** — End-to-end non-custodial wallet and authentication ecosystem architected across mobile, SDK, and backend layers:
   - **Mobile App (`toropass_wallet`):** Flutter Android wallet with a packaged production APK release (`v1.0.1`).
   - **Client SDK (`toroid_client`):** Drop-in Flutter SDK handling deep-linking and OAuth-style consent flows.
   - **Backend Middleware:** NestJS Dynamic Module for Node.js service integration.
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/faroukk-bello) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/maverick_3_0)
 
 # 💻 Tech Stack:
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
